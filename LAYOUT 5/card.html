@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Divine Aura</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background:#FAF1E6;
+    font-family:'Montserrat', sans-serif;
+}
+
+/* NAVBAR */
+.brand{
+    font-family:'Cinzel Decorative', serif;
+    font-size:28px;
+    font-weight:700;
+}
+
+.navbar{
+    background:#F4DFD6;
+}
+
+/* SECTION CARD */
+.cart-box{
+    background:#FFF;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* BUTTON */
+.btn-main{
+    background:#B9A792;
+    color:#fff;
+    border-radius:25px;
+}
+
+/* FOOTER */
+footer{
+    background:#D8B7A3;
+    color:#222;
+}
+
+footer h5{
+    font-family:'Cinzel Decorative', serif;
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand brand" href="#">DIVINE AURA</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Collections</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO IMAGE -->
+<div>
+  <img src="contact.png" class="w-100">
+</div>
+
+<!-- CART -->
+<section class="container my-5">
+  <div class="row g-4">
+
+    <div class="col-lg-8">
+      <div class="cart-box">
+        <h5>Shopping Cart</h5><hr>
+
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="d-flex align-items-center">
+              <img src="shop 7.png" class="me-3 rounded">
+              <div>
+                <strong>Channel</strong><br>
+                <small>50ml</small>
+              </div>
+            </div>
+
+            <div>Rs 550.00</div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="cart-box">
+        <h5>Order Summary</h5><hr>
+        <p>Subtotal: Rs 550.00</p>
+        <p>Shipping: Rs 150.00</p>
+        <p><strong>Total: Rs 700.00</strong></p>
+
+        <button class="btn btn-main w-100 mb-2">Proceed to Checkout</button>
+        <button class="btn btn-outline-secondary w-100">Continue Shopping</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-lg-4">
+        <h5>DIVINE AURA</h5>
+        <p>©2025 all rights reserved</p>
+      </div>
+
+      <div class="col-lg-4">
+        <h6>Pages</h6>
+        <p>Home • Collections • Blog • Contact</p>
+      </div>
+
+      <div class="col-lg-4">
+        <h6>Contact</h6>
+        <p>📞 +91 123 456 7890</p>
+        <p>📩 info@divineaura.com</p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
